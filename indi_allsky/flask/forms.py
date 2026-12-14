@@ -3777,6 +3777,7 @@ class IndiAllskyConfigForm(FlaskForm):
         ),
         'Network Web Cameras' : (
             ('pycurl_camera', 'pyCurl Camera'),
+            ('file_inbox', 'File Inbox (JPEG + FITS uploaded to a folder)'),
         ),
         'Special Function' : (
             ('indi_accumulator', 'INDI Accumulator'),

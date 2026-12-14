@@ -639,7 +639,7 @@ class CaptureWorker(Process):
                             if self.config['CAMERA_INTERFACE'].startswith('pycurl'):
                                 ### camera does not obey expsoure values
                                 pass
-                            elif self.config['CAMERA_INTERFACE'] == 'indi_passive':
+                            elif self.config['CAMERA_INTERFACE'] in ('indi_passive', 'file_inbox'):
                                 ### camera does not obey expsoure values
                                 pass
                             else:

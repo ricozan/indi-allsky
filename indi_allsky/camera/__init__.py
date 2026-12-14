@@ -24,6 +24,7 @@ from .libcamera_mqtt import IndiClientLibCameraImx378Mqtt as mqtt_imx378
 from .libcamera_mqtt import IndiClientLibCameraImx708Mqtt as mqtt_imx708
 from .libcamera_mqtt import IndiClientLibCameraOv64a40OwlSightMqtt as mqtt_64mp_owlsight
 from .pycurl_camera import IndiClientPycurl as pycurl_camera
+from .file_inbox import IndiClientFileInbox as file_inbox
 from .test_cameras import IndiClientTestCameraBubbles as test_bubbles
 from .test_cameras import IndiClientTestCameraRotatingStars as test_rotating_stars
 
@@ -54,6 +55,7 @@ __all__ = (
     'mqtt_imx708',
     'mqtt_64mp_owlsight',
     'pycurl_camera',
+    'file_inbox',
     'test_bubbles',
     'test_rotating_stars',
 )
